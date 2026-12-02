@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "gameinfocore",
+  "version": "${mod_version}",
+  "name": "GameInfoCore",
+  "description": "The prerequisite library for the GameInfo mod.",
+  "authors": ["Coda_R5"],
+  "license": "LGPL-3.0-or-later",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.codar5.gameinfolib.GameInfoCoreInit"]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "26.4-pre.3"
+  }
+}
