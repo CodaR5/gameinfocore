@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "gameinfocore",
   "version": "${mod_version}",
-  "name": "GameInfoCore",
+  "name": "GameInfo Unofficial Port Core",
   "description": "The prerequisite library for the GameInfo mod.",
   "authors": [
     "Coda_R5"
