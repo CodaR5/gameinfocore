@@ -9,7 +9,7 @@
   ],
   "license": "LGPL-3.0-or-later",
   "environment": "*",
-  "icon": "assets/gameinfo/icon.png",
+  "icon": "assets/gameinfocore/icon.png",
   "contact": {
     "homepage": "https://modrinth.com/mod/gupc",
     "sources": "https://github.com/CodaR5/gameinfocore",
